@@ -23,40 +23,6 @@
 
 ## Featured Projects
 
-### [PulseGrid – Enterprise Project Pipeline & AI Operations Platform](https://github.com/Yasserashraf1/PulseGrid-Showcase)
-
-**Flutter Web · Supabase · PostgreSQL · Gemini AI**
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-PulseGrid-2F3DFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pulsegrid-26f18.web.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yasserashraf1/PulseGrid-Showcase)
-
-PulseGrid is a unified enterprise operations platform designed to replace fragmented spreadsheet-based project tracking across five specialized departments: **BD, R&D, 2D, 3D, and PMO**.
-
-Built with Flutter Web, Clean Architecture, BLoC/Cubit, and Supabase/PostgreSQL, it combines project planning, workload management, analytics, reporting, and AI-assisted operations.
-
-#### Key Capabilities
-
-- **Interactive Project Pipeline**: Project lifecycle management, department workstreams, unique project numbering, and inline assignment and status editing.
-- **Matrix & Gantt Timeline**: Drag-to-schedule dates, department filtering, daily/weekly/monthly timelines, and planned vs. actual progress visualization.
-- **Automated Progress Engine**: PostgreSQL-based working-day calculations, configurable weekends, holidays, pause/resume intervals, and workload-point-weighted progress.
-- **Multi-Role Workspace**: Role-based access for Super Admins, Admins, and Employees, with configurable permissions and audit history.
-- **Analytics & Reporting**: Company, department, and employee dashboards with interactive charts and PDF/Excel exports.
-- **Notifications & Collaboration**: Due-date notifications, email delivery, internal messaging, and a personal notepad.
-- **Gemini AI Copilot**: AI project kickoff, workload-balanced assignee suggestions, executive risk briefs, and audit summaries.
-- **Bilingual Responsive UI**: English and Arabic localization, RTL/LTR support, and light/dark themes across desktop, tablet, and mobile.
-
-#### Technical Highlights
-
-- **Frontend**: Flutter Web, Dart, Clean Architecture, BLoC/Cubit, GoRouter
-- **Backend**: Supabase, PostgreSQL, PostgREST, Realtime
-- **Database**: 28 SQL migrations and 6 Deno Edge Functions
-- **AI**: Google Gemini API
-- **Reporting**: PDF, Excel, interactive analytics
-- **Testing**: 232 automated tests covering application workflows, widgets, routing, localization, and themes
-- **Hosting**: Firebase Hosting
-
----
-
 ### [MoLancer – Multi-Currency Financial Management Platform](https://appforyou.store/MoLancer/)
 
 **Flutter · Riverpod · Supabase · PostgreSQL · Firebase**
@@ -88,6 +54,40 @@ I designed, developed, and launched the application end-to-end, including the Fl
 - **Integrations**: Exchange-rate APIs, Firebase Cloud Messaging, Firebase Crashlytics
 - **Local Storage**: SQLite and offline synchronization
 - **Testing**: Unit and widget tests
+
+---
+
+### [PulseGrid – Enterprise Project Pipeline & AI Operations Platform](https://github.com/Yasserashraf1/PulseGrid-Showcase)
+
+**Flutter Web · Supabase · PostgreSQL · Gemini AI**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-PulseGrid-2F3DFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pulsegrid-26f18.web.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yasserashraf1/PulseGrid-Showcase)
+
+PulseGrid is a unified enterprise operations platform designed to replace fragmented spreadsheet-based project tracking across five specialized departments: **BD, R&D, 2D, 3D, and PMO**.
+
+Built with Flutter Web, Clean Architecture, BLoC/Cubit, and Supabase/PostgreSQL, it combines project planning, workload management, analytics, reporting, and AI-assisted operations.
+
+#### Key Capabilities
+
+- **Interactive Project Pipeline**: Project lifecycle management, department workstreams, unique project numbering, and inline assignment and status editing.
+- **Matrix & Gantt Timeline**: Drag-to-schedule dates, department filtering, daily/weekly/monthly timelines, and planned vs. actual progress visualization.
+- **Automated Progress Engine**: PostgreSQL-based working-day calculations, configurable weekends, holidays, pause/resume intervals, and workload-point-weighted progress.
+- **Multi-Role Workspace**: Role-based access for Super Admins, Admins, and Employees, with configurable permissions and audit history.
+- **Analytics & Reporting**: Company, department, and employee dashboards with interactive charts and PDF/Excel exports.
+- **Notifications & Collaboration**: Due-date notifications, email delivery, internal messaging, and a personal notepad.
+- **Gemini AI Copilot**: AI project kickoff, workload-balanced assignee suggestions, executive risk briefs, and audit summaries.
+- **Bilingual Responsive UI**: English and Arabic localization, RTL/LTR support, and light/dark themes across desktop, tablet, and mobile.
+
+#### Technical Highlights
+
+- **Frontend**: Flutter Web, Dart, Clean Architecture, BLoC/Cubit, GoRouter
+- **Backend**: Supabase, PostgreSQL, PostgREST, Realtime
+- **Database**: 28 SQL migrations and 6 Deno Edge Functions
+- **AI**: Google Gemini API
+- **Reporting**: PDF, Excel, interactive analytics
+- **Testing**: 232 automated tests covering application workflows, widgets, routing, localization, and themes
+- **Hosting**: Firebase Hosting
 
 ---
 
